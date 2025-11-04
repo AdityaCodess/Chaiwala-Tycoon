@@ -110,6 +110,23 @@ body {
 }
 
 /* Right Column Styling */
+
+/* --- NEW STYLE FOR THE HEADER --- */
+#game-title-header {
+  width: 100%;
+  padding: 15px 20px;
+  background: #fff;
+  border-bottom: 1px solid #eee;
+  text-align: center;
+}
+
+#game-title-header h2 {
+  color: #319795;
+  font-weight: 700;
+  font-size: 1.4rem;
+}
+/* --- END NEW STYLE --- */
+
 #store-tabs {
   display: flex;
   border-bottom: 1px solid #ddd;
@@ -539,5 +556,14 @@ body {
   .tab-button {
     padding: 12px;
     font-size: 1rem;
+  }
+
+  /* --- Make title header smaller on mobile --- */
+  #game-title-header {
+    padding: 12px;
+  }
+
+  #game-title-header h2 {
+    font-size: 1.2rem;
   }
 }
