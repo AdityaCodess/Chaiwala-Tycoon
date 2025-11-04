@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chaiwala Tycoon</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/data.js" defer></script>
+    <script src="js/game.js" defer></script>
+    <script src="js/ui.js" defer></script>
+    <script src="js/main.js" defer></script>
+</head>
+
+<body>
+
+    <div id="game-container">
+
+        <section id="left-column">
+            <div id="chai-counter">
+                <h1 id="coin-count">0</h1>
+                <p>Coins</p>
+                <p id="cps-display">per second: 0</p>
+            </div>
+
+            <div id="kettle-area">
+                <button id="kettle-button" class="kettle-button">
+                    <img src="assets/images/kettle.png" alt="Chai Kettle">
+                </button>
+            </div>
+
+            <div id="boost-area">
+                <button id="selfie-boost-button" class="boost-button hidden">
+                    Start Hype! 🤳
+                </button>
+            </div>
+
+        </section>
+        <section id="right-column">
+            <div id="store-tabs">
+                <button class="tab-button active" data-tab="upgrades">Upgrades</button>
+                <button class="tab-button" data-tab="assistants">Assistants</button>
+            </div>
+
+            <div id="store-content">
+                <div id="upgrades-list" class="store-panel active">
+                </div>
+
+                <div id="assistants-list" class="store-panel">
+                </div>
+            </div>
+        </section>
+
+    </div>
+</body>
+
+</html>
