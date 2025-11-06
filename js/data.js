@@ -82,3 +82,37 @@ const allAssistants = {
         sound: "assets/audio/modi_sound.mp3"
     },
 };
+
+// --- NEW PRESTIGE SKILL TREE ---
+const allPrestigeUpgrades = {
+    "loyal_follower": {
+        id: "loyal_follower",
+        name: "Loyal Follower",
+        description: "Start every new game with 1 free Raju.",
+        cost: 2,
+    },
+    "kettle_handling": {
+        id: "kettle_handling",
+        name: "Kettle Handling",
+        description: "Your clicks are permanently 100% (2x) more effective.",
+        cost: 3,
+    },
+    "political_momentum": {
+        id: "political_momentum",
+        name: "Political Momentum",
+        description: "Gain +10% more Political Capital from every prestige.",
+        cost: 5,
+    },
+    "efficient_strategist": {
+        id: "efficient_strategist",
+        name: "Efficient Strategist",
+        description: "Amit is 50% cheaper, permanently.",
+        cost: 5,
+    },
+    "golden_cup": {
+        id: "golden_cup",
+        name: "The Golden Cup",
+        description: "Permanently doubles the profit of ALL chai (clicks and idle).",
+        cost: 10,
+    }
+};

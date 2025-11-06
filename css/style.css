@@ -71,6 +71,13 @@ body {
   margin-top: 10px !important;
 }
 
+#prestige-bonus-display {
+  font-size: 1.1rem !important;
+  color: #319795 !important;
+  font-weight: 500;
+  margin-top: 10px !important;
+}
+
 #kettle-area {
   display: flex;
   justify-content: center;
@@ -110,8 +117,6 @@ body {
 }
 
 /* Right Column Styling */
-
-/* --- NEW STYLE FOR THE HEADER --- */
 #game-title-header {
   width: 100%;
   padding: 15px 20px;
@@ -125,7 +130,6 @@ body {
   font-weight: 700;
   font-size: 1.4rem;
 }
-/* --- END NEW STYLE --- */
 
 #store-tabs {
   display: flex;
@@ -306,6 +310,96 @@ body {
   transform: none;
   box-shadow: none;
   opacity: 0.7;
+}
+
+/* --- NEW PRESTIGE PANEL STYLES --- */
+#prestige-list {
+  padding: 0; /* Remove padding to let header fill width */
+  text-align: center;
+}
+
+#prestige-header {
+  padding: 15px;
+  background-color: #f9f9f9;
+  border-bottom: 1px solid #eee;
+}
+
+#prestige-currency-display {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #319795;
+  margin-bottom: 10px;
+}
+#prestige-currency-display span {
+  color: #2c7a7b;
+}
+
+.prestige-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 1.1rem;
+  padding: 10px;
+  background: #fff;
+  border: 1px solid #eee;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+
+.prestige-info span {
+  font-weight: 700;
+  color: #333;
+}
+
+#prestige-button {
+  margin-top: 0;
+  background: #319795; /* Match theme */
+}
+
+#prestige-upgrade-store {
+  padding: 15px; /* Add padding back for the store part */
+}
+
+#prestige-upgrade-store h3 {
+  font-size: 1.5rem;
+  color: #333;
+  margin-bottom: 15px;
+  border-bottom: 2px solid #eee;
+  padding-bottom: 5px;
+}
+
+/* --- Style for the new prestige buttons --- */
+.prestige-upgrade {
+  /* Re-use the .upgrade style */
+  display: block;
+  width: 100%;
+  text-align: left;
+  padding: 15px;
+  background: #fff;
+  border: 1px solid #eee;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.prestige-upgrade:hover {
+  background-color: #f9f9f9;
+}
+
+.prestige-upgrade strong {
+  display: block;
+  font-size: 1.1rem;
+  color: #333;
+}
+.prestige-upgrade small {
+  display: block;
+  color: #777;
+  margin: 2px 0 5px;
+}
+.prestige-upgrade span {
+  font-weight: 500;
+  color: #319795; /* Cost color */
 }
 
 /* --- NEW MEME ANIMATIONS --- */
@@ -558,12 +652,30 @@ body {
     font-size: 1rem;
   }
 
-  /* --- Make title header smaller on mobile --- */
+  /* Make title header smaller on mobile */
   #game-title-header {
     padding: 12px;
   }
 
   #game-title-header h2 {
     font-size: 1.2rem;
+  }
+
+  /* --- Prestige Panel Mobile --- */
+  .prestige-info {
+    font-size: 1rem;
+    padding: 10px;
+  }
+  #prestige-header {
+    padding: 10px;
+  }
+  #prestige-currency-display {
+    font-size: 1.2rem;
+  }
+  #prestige-upgrade-store {
+    padding: 10px;
+  }
+  #prestige-upgrade-store h3 {
+    font-size: 1.3rem;
   }
 }

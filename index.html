@@ -21,6 +21,7 @@
                 <h1 id="coin-count">0</h1>
                 <p>Coins</p>
                 <p id="cps-display">per second: 0</p>
+                <p id="prestige-bonus-display">Bonus: +0%</p>
             </div>
 
             <div id="kettle-area">
@@ -41,9 +42,11 @@
             <div id="game-title-header">
                 <h2>Chaiwala Tycoon ☕</h2>
             </div>
+
             <div id="store-tabs">
                 <button class="tab-button active" data-tab="upgrades">Upgrades</button>
                 <button class="tab-button" data-tab="assistants">Assistants</button>
+                <button class="tab-button" data-tab="prestige">Prestige ☕️</button>
             </div>
 
             <div id="store-content">
@@ -51,6 +54,27 @@
                 </div>
 
                 <div id="assistants-list" class="store-panel">
+                </div>
+
+                <div id="prestige-list" class="store-panel">
+
+                    <div id="prestige-header">
+                        <div id="prestige-currency-display">
+                            Spendable ☕️: <span id="political-capital-display">0</span>
+                        </div>
+                        <div class="prestige-info">
+                            <strong>Will Gain on Reset:</strong>
+                            <span id="prestige-gain">0 ☕️</span>
+                        </div>
+                        <button id="prestige-button" class="boost-button">
+                            Run for Office (Reset)
+                        </button>
+                    </div>
+
+                    <div id="prestige-upgrade-store">
+                        <h3>Political Skill Tree</h3>
+                    </div>
+
                 </div>
             </div>
         </section>
